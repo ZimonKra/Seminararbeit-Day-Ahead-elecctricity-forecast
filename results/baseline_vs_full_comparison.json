@@ -1,0 +1,22 @@
+{
+  "baseline_features": 3,
+  "full_model_features": 109,
+  "baseline_test": {
+    "wis_mean": 279.1229412106217,
+    "wis_median": 14.63158117617175,
+    "coverage": 0.8862591911764706,
+    "mae": 24.106618958706377
+  },
+  "full_model_test": {
+    "test_wis_mean": 10.42,
+    "test_wis_median": 9.47,
+    "test_coverage": 88.5,
+    "test_mae": 15.28
+  },
+  "improvement": {
+    "wis_mean_pct": -96.26687797326655,
+    "wis_median_pct": -35.276988276411565,
+    "coverage_pp": -0.125919117647058,
+    "mae_pct": -36.61491880643239
+  }
+}

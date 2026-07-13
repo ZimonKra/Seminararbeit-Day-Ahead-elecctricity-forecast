@@ -1,0 +1,10 @@
+{
+  "n_test_hours": 4352,
+  "period": "2025-10-31 15:00:00+01:00 \u2014 2026-04-30 23:00:00+02:00",
+  "baseline_mae_eur_mwh": 32.81418198529412,
+  "model_mae_eur_mwh": 15.283019275755876,
+  "improvement_pct": 53.42556677900715,
+  "coverage_95pct": 0.8853400735294118,
+  "baseline_coverage": 0.7922794117647058,
+  "n_features": 109
+}

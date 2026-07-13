@@ -1,0 +1,6 @@
+,WIS,MAE,Cov95,Cov50
+LightGBM (Quantil),10.34,16.31,82.59,38.07
+Gradient Boosting (Quantil),11.17,17.62,87.91,46.31
+Quantil-Random-Forest,11.09,18.08,94.87,56.44
+Lineare Quantilregression,10.48,17.04,88.69,45.63
+"v2 (final, volle Pipeline)",10.65,16.91,88.82,48.1

@@ -1,0 +1,17 @@
+# Umgebungen / lokale Tools
+.venv/
+.vscode/
+.claude/
+__pycache__/
+*.pyc
+
+# Geheimnisse: NIE committen (API-Keys)
+.env
+**/.env
+*.git_disabled/
+
+# Regenerierbar (106 MB): build_training_set.py --keep-scalers
+data/processed/training_set*.csv
+
+# Lokale Backups
+ARCHIV_nicht_abgeben/

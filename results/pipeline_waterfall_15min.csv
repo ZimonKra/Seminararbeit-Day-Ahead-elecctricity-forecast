@@ -1,0 +1,5 @@
+,WIS,MAE,Cov95,Cov50,Bias,dWIS_vs_S1_%
+1. LightGBM · 109 Merkmale (roh),12.501,19.205,78.311,29.755,-5.396,0.0
+2. + SHAP-Reduktion · 45 Merkmale (roh),12.544,19.215,81.416,31.164,-3.446,0.338
+3. + symmetrische CQR,12.245,19.215,85.61,39.769,-3.446,-2.054
+4. + asymmetrische CQR (= v2),12.231,19.215,85.655,45.176,-3.446,-2.162

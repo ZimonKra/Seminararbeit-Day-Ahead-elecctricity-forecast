@@ -1,0 +1,10 @@
+{
+  "baseline_crps_eur_mwh": 24.725184713924634,
+  "model_crps_eur_mwh": 11.931173577916752,
+  "improvement_pct": 51.74485563621533,
+  "coverage_80pct": 0.5581341911764706,
+  "width_80pct_eur_mwh": 30.406005291404227,
+  "mae_median_eur_mwh": 15.27511403452213,
+  "n_test_hours": 4352,
+  "period": "2025-10-31 15:00:00+01:00  \u2192  2026-04-30 23:00:00+02:00"
+}

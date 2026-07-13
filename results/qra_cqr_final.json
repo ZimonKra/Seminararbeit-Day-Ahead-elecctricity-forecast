@@ -1,0 +1,32 @@
+{
+  "quantiles": [
+    0.025,
+    0.25,
+    0.5,
+    0.75,
+    0.975
+  ],
+  "n_features": 109,
+  "n_test_hours": 4352,
+  "test_period": "2025-10-31 15:00:00+01:00 -- 2026-04-30 23:00:00+02:00",
+  "before_cqr": {
+    "coverage_95pct": 0.8835018382352942,
+    "interval_width_eur_mwh": 72.74147099760945,
+    "mae_median_eur_mwh": 15.314967935414215,
+    "wis_mean": 183.59303931256073,
+    "wis_median": 10.420646749039228
+  },
+  "after_cqr": {
+    "coverage_95pct": 0.8899356617647058,
+    "interval_width_eur_mwh": 69.76299796493464,
+    "mae_median_eur_mwh": 20.200725712855274,
+    "wis_mean": 189.1237954193936,
+    "wis_median": 15.879588684772614
+  },
+  "improvement": {
+    "coverage_delta": 0.006433823529411686,
+    "width_delta_eur_mwh": -2.9784730326748132,
+    "mae_delta_eur_mwh": 4.885757777441059,
+    "wis_improvement_pct": -3.012508604651909
+  }
+}

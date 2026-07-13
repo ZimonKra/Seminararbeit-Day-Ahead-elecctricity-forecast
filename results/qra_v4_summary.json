@@ -1,0 +1,60 @@
+{
+  "model_version": "v4_hourly",
+  "n_features": 42,
+  "n_models": 120,
+  "training_changes": [
+    "24 \u00d7 5 = 120 Modelle, je Stunde \u00d7 Quantil",
+    "hour, hour_sin, hour_cos gedroppt (innerhalb Stunde konstant)",
+    "CQR gepooled (1441 Val-Punkte), nicht per Stunde",
+    "min_child_samples 30 \u2192 15, n_estimators 800, early_stopping=80 als Callback"
+  ],
+  "test_metrics_v4": {
+    "wis_mean": 12.114518326798965,
+    "mae_median": 18.38666755242231,
+    "cov_50": 0.3516890328551596,
+    "cov_95": 0.8111985192040722,
+    "width_95": 94.21295247790242,
+    "width_50": 23.88041067324231,
+    "bias": -0.8486492159315496
+  },
+  "test_metrics_v2": {
+    "wis_mean": 10.685629145001863,
+    "mae_median": 16.932037704149497,
+    "cov_50": 0.4826469227209625,
+    "cov_95": 0.8875520592318371,
+    "width_95": 82.42308968157475,
+    "width_50": 25.430972059968198,
+    "bias": -3.3540966620459254
+  },
+  "last4d_metrics_v4": {
+    "wis_mean": 11.998060021427298,
+    "mae_median": 18.27016113898805,
+    "cov_50": 0.23958333333333334,
+    "cov_95": 0.6875,
+    "width_95": 94.22573948615211,
+    "width_50": 28.25510102273653,
+    "bias": -6.351680885292267
+  },
+  "last4d_metrics_v2": {
+    "wis_mean": 9.13827425670368,
+    "mae_median": 13.616165477701527,
+    "cov_50": 0.4895833333333333,
+    "cov_95": 0.8645833333333334,
+    "width_95": 82.21885933874337,
+    "width_50": 25.659273992188258,
+    "bias": -6.589634263355383
+  },
+  "walkforward30d": {
+    "wis_v4_mean": 15.537905607593135,
+    "wis_v2_mean": 13.154922813979104,
+    "mae_v4_mean": 21.820421870860482,
+    "mae_v2_mean": 19.111101091257108,
+    "days_v4_better_wis": 4,
+    "days_v4_better_mae": 8
+  },
+  "night_jumps_eur": {
+    "actual": 5.4366666666666665,
+    "v2_q50": 6.081666666666667,
+    "v4_q50": 6.691666666666667
+  }
+}

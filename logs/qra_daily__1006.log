@@ -1,0 +1,40 @@
+======================================================= 
+EW1 Daily QRA Pipeline - 12.05.2026 10:06:06,12 
+======================================================= 
+ 
+[10:06:06,14] STEP 1: Fetching daily data (SMARD/ENTSO-E/Weather)... 
+Connection Error, retrying in 10 seconds
+Connection Error, retrying in 10 seconds
+Connection Error, retrying in 10 seconds
+Connection Error, retrying in 10 seconds
+Connection Error, retrying in 10 seconds
+Connection Error, retrying in 10 seconds
+================================================================
+  EW1 Daily Pipeline  |  Forecast-Ziel: 2026-05-13
+  Lauf um: 2026-05-12 10:06:08
+================================================================
+
+[1/6] Live-Fetches fuer Forecast-Ziel = 2026-05-13 ...
+  [a] ENTSO-E (Load + Wind/Solar) ...
+      WARNUNG load_forecast: HTTPSConnectionPool(host='web-api.tp.entsoe.eu', port=443): Max retries exceeded with url: /api?documentType=A65&processType=A01&outBiddingZone_Domain=10Y1001A1001A83F&securityToken=da690389-918d-400c-8b11-33e296dd2ca1&periodStart=202603312200&periodEnd=202605132200 (Caused by NameResolutionError("HTTPSConnection(host='web-api.tp.entsoe.eu', port=443): Failed to resolve 'web-api.tp.entsoe.eu' ([Errno 11001] getaddrinfo failed)"))
+      WARNUNG wind/solar: HTTPSConnectionPool(host='web-api.tp.entsoe.eu', port=443): Max retries exceeded with url: /api?documentType=A69&processType=A01&in_Domain=10Y1001A1001A83F&securityToken=da690389-918d-400c-8b11-33e296dd2ca1&periodStart=202603312200&periodEnd=202605132200 (Caused by NameResolutionError("HTTPSConnection(host='web-api.tp.entsoe.eu', port=443): Failed to resolve 'web-api.tp.entsoe.eu' ([Errno 11001] getaddrinfo failed)"))
+Traceback (most recent call last):
+  File "c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py", line 536, in <module>
+    main()
+  File "c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py", line 469, in main
+    df = build_feature_row(target)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py", line 296, in build_feature_row
+    entsoe = fetch_entsoe(client, target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py", line 133, in fetch_entsoe
+    df = pd.concat([load, sw], axis=1)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\.venv\Lib\site-packages\pandas\core\reshape\concat.py", line 461, in concat
+    objs = _sanitize_mixed_ndim(objs, sample, ignore_index, bm_axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\.venv\Lib\site-packages\pandas\core\reshape\concat.py", line 522, in _sanitize_mixed_ndim
+    raise ValueError(
+ValueError: cannot concatenate unaligned mixed dimensional NDFrame objects
+ 
+ERROR: Daily pipeline failed 

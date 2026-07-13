@@ -1,0 +1,100 @@
+======================================================= 
+EW1 Daily QRA Pipeline - 04.05.2026 16:14:42,39 
+======================================================= 
+ 
+[16:14:42,40] STEP 1: Fetching daily data (SMARD/ENTSO-E/Weather)... 
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\build_training_set.py:182: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["hdh"] = (base_heat - temps).clip(lower=0)   # Heizgradstunden
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\build_training_set.py:183: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["cdh"] = (temps - base_cool).clip(lower=0)   # Kuehlgradstunden
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\build_training_set.py:184: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["discomfort"] = df["hdh"] + df["cdh"]
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\build_training_set.py:194: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["load_rate_solar"] = (
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\build_training_set.py:200: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["load_rate_wind"] = (
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py:387: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df[c] = pf[c]
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py:396: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["agg_wind100m_mean"] = df[wind_cols].mean(axis=1)
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py:397: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["agg_wind100m_max"]  = df[wind_cols].max(axis=1)
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py:399: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["agg_solar_mean"] = df[solar_cols].mean(axis=1)
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py:400: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["agg_solar_max"]  = df[solar_cols].max(axis=1)
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py:402: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["agg_temp_mean"] = df[temp_cols].mean(axis=1)
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py:403: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["agg_temp_min"]  = df[temp_cols].min(axis=1)
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py:404: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["agg_temp_max"]  = df[temp_cols].max(axis=1)
+c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py:406: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  df["agg_cloud_mean"] = df[cloud_cols].mean(axis=1)
+================================================================
+  EW1 Daily Pipeline  |  Forecast-Ziel: 2026-05-05
+  Lauf um: 2026-05-04 16:14:43
+================================================================
+
+[1/6] Live-Fetches fuer Forecast-Ziel = 2026-05-05 ...
+  [a] ENTSO-E (Load + Wind/Solar) ...
+      2026-04-25 00:00:00+02:00  ->  2026-05-05 23:00:00+02:00  (264h x 5 Spalten)
+  [b] SMARD (Preis + Lasten) ...
+      2026-04-20 00:00:00+02:00  ->  2026-05-05 23:00:00+02:00  (384h x 3 Spalten)
+  [c] Open-Meteo (12 Standorte) ...
+      2026-04-25 00:00:00+02:00  ->  2026-05-06 23:00:00+02:00  (288h x 72 Spalten)
+  [d] Commodities (TTF + EUA) ...
+      2026-03-19  ->  2026-05-04  (32 Tage)
+
+[2/6] Gemeinsamer Stundenraster ...
+      2026-04-25 00:00:00+02:00  ->  2026-05-06 23:00:00+02:00  (288h)
+
+[3/6] Features zusammenfuehren (gleiche Lag-Logik wie Training) ...
+[4/6] Wetter-Aggregate ...
+
+[5/6] Extrahiere D+1 (2026-05-05, 24 Stunden) ...
+[6/6] Skaliere mit gespeichertem Scaler ...
+      => feature_row_2026-05-05.csv
+      => feature_row_2026-05-05_scaled.csv
+
+  NaN-Bericht je Feature-Gruppe:
+    Target                              1 Spalten  OK
+    ENTSO-E Load D+1                    1 Spalten  OK
+    ENTSO-E Wind/Solar (Lag48h)         4 Spalten  OK
+    SMARD Last (Lag72h)                 2 Spalten  OK
+    Preis-Lags                          3 Spalten  OK
+    Commodities                         2 Spalten  !!! 24/48 NaN
+    Schulferien                         1 Spalten  OK
+    Kapazitaet                          3 Spalten  OK
+    Kalender/Saison                    11 Spalten  OK
+    Derived                             5 Spalten  OK
+    Preis-Statistiken                  10 Spalten  OK
+    Wetter (12 Standorte)              72 Spalten  OK
+    Wetter-Aggregate                    8 Spalten  OK
+
+================================================================
+  Shape:       (24, 123)  (24 Stunden x 123 Features)
+  Erste Spalten:    ['target_da_price', 'fc_load_mw', 'lag48h_da_solar_mw', 'lag48h_da_wind_onshore_mw', 'lag48h_da_wind_offshore_mw', 'lag48h_da_wind_total_mw']
+  Letzte Spalten:   ['agg_temp_mean', 'agg_temp_min', 'agg_temp_max', 'agg_cloud_mean']  (Wetter-Aggregate)
+================================================================
+[16:15:09,99] OK: Daily data pipeline completed 
+ 
+[16:15:10,01] STEP 2: Submitting QRA forecast to Energy Arena... 
+Target start defaulted to 2026-05-06T00:00:00+02:00 from API next_target_start 2026-05-06T00:00:00+02:00
+[QRA] Generiere Vorhersage fuer 2026-05-06
+[QRA] Payload: 24 Stunden x 5 Quantile
+[QRA] Stunde 0: [np.float64(97.73), np.float64(112.62), np.float64(120.98), np.float64(125.81), np.float64(144.16)]
+Local forecast payload created successfully (challenge_id=8, file=C:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\energy-arena-participate\submitted_payloads\challenge_7_qra__1614.json).
+Target start: 2026-05-06T00:00:00+02:00
+No submission was sent. Inspect the file and then use submit_forecast_to_energy_arena.py.
+[16:15:32,85] OK: QRA payload created 
+ 
+[16:15:32,87] STEP 3: Submitting payload to Energy Arena API... 
+Submitting payload from submitted_payloads\challenge_7_qra__1614.json (challenge_id=8)
+Target start: 2026-05-06T00:00:00+02:00
+OK -> submission_id=6271
+[16:15:33,80] OK: Energy Arena submission completed 
+ 
+======================================================= 
+OK - Daily QRA Pipeline completed successfully 
+======================================================= 

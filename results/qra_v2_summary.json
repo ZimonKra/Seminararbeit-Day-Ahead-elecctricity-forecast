@@ -1,0 +1,30 @@
+{
+  "model_version": "v2",
+  "n_features": 45,
+  "training_changes": [
+    "Reduzierte Features (109 -> 45)",
+    "Wetter-Cluster: Wind-Nord + PV-Sued statt 11 Staedte",
+    "Drift-Features (ratio_7d_30d, zscore_30d, volatility_7d, trend_30d)",
+    "Outlier-Clipping target [-50, 300] EUR/MWh",
+    "Recency-Weighting Halbwertszeit 365 Tage",
+    "CQR nur fuer aeussere Quantile (q025, q975), nicht fuer Median"
+  ],
+  "test_metrics_v2": {
+    "wis_mean": 10.685629145001863,
+    "mae_median": 16.932037704149497,
+    "cov_50": 0.4826469227209625,
+    "cov_95": 0.8875520592318371,
+    "width_95": 82.42308968157475,
+    "width_50": 25.430972059968198,
+    "bias": -3.3540966620459254
+  },
+  "test_metrics_v1": {
+    "wis_mean": 11.639926024010087,
+    "mae_median": 21.04822639298406,
+    "cov_50": 0.6890328551596483,
+    "cov_95": 0.8625636279500232,
+    "width_95": 74.95169697025688,
+    "width_50": 36.769614829826295,
+    "bias": 12.36284940244503
+  }
+}

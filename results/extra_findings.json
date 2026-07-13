@@ -1,0 +1,54 @@
+{
+  "coverage_decay": {
+    "slope_pp_per_30d": -6.13,
+    "start_cov_pct": 98.1,
+    "end_cov_pct": 79.5,
+    "horizon_days": 90
+  },
+  "regime_split": {
+    "spike_threshold_eur": 155.8,
+    "regimes": {
+      "Normal": {
+        "n": 1878,
+        "anteil": 86.0,
+        "WIS": 8.43,
+        "Cov95": 93.2
+      },
+      "Negativpreis": {
+        "n": 163,
+        "anteil": 7.5,
+        "WIS": 30.44,
+        "Cov95": 47.9
+      },
+      "Spitze": {
+        "n": 142,
+        "anteil": 6.5,
+        "WIS": 17.28,
+        "Cov95": 77.5
+      }
+    }
+  },
+  "drift_ablation": {
+    "wis_mit_drift": 10.65,
+    "wis_ohne_drift": 10.67,
+    "dWIS_pct": -0.19,
+    "n_features_ohne": 41
+  },
+  "dm_test": {
+    "Naive": {
+      "dm": -10.62,
+      "p": 0.0,
+      "sig_5pct": true
+    },
+    "+EMOS": {
+      "dm": 1.88,
+      "p": 0.0601,
+      "sig_5pct": false
+    },
+    "+RollingCQR": {
+      "dm": 1.76,
+      "p": 0.0778,
+      "sig_5pct": false
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "model_version": "v3",
+  "n_features": 48,
+  "new_features_vs_v2": [
+    "price_roll7d_std_hour",
+    "lag168h_zscore",
+    "lag168h_extreme_flag"
+  ],
+  "changes": [
+    "price_roll7d_std_hour: stunden-konditionale Volatilitaet (Nacht-Stabilitaet)",
+    "lag168h_zscore: relativer Vorwoche-Lag, robust gegen Crash-Verzerrung",
+    "lag168h_extreme_flag: binaerer Outlier-Indikator",
+    "sonst identisch zu v2 (Hyperparameter, Recency, asymmetrisches CQR)"
+  ],
+  "test_metrics_v2": {
+    "wis_mean": 10.687747222089884,
+    "mae_median": 16.938447807962277,
+    "cov_50": 0.4807959278111985,
+    "cov_95": 0.8870893105043961,
+    "width_95": 82.41343676778735,
+    "width_50": 25.423770846783594,
+    "bias": -3.3332000624386517
+  },
+  "test_metrics_v3": {
+    "wis_mean": 10.940756959933337,
+    "mae_median": 16.97222528893133,
+    "cov_50": 0.4937528921795465,
+    "cov_95": 0.8778343359555761,
+    "width_95": 80.780802470679,
+    "width_50": 26.74775934530217,
+    "bias": -3.470290061774576
+  },
+  "last4days_metrics_v2": {
+    "wis_mean": 9.13882450551453,
+    "mae_median": 13.62007956605762,
+    "cov_50": 0.4895833333333333,
+    "cov_95": 0.8645833333333334,
+    "width_95": 82.20180314516885,
+    "width_50": 25.6706896223446,
+    "bias": -6.600096743916445
+  },
+  "last4days_metrics_v3": {
+    "wis_mean": 9.773237551411848,
+    "mae_median": 15.142930706555461,
+    "cov_50": 0.5208333333333334,
+    "cov_95": 0.8645833333333334,
+    "width_95": 79.57240898790478,
+    "width_50": 28.739414225500933,
+    "bias": -7.254121599076957
+  }
+}

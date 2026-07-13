@@ -1,0 +1,62 @@
+{
+  "n_features": 109,
+  "n_samples_analyzed": 2000,
+  "top_10_features": [
+    {
+      "rank": 1,
+      "name": "lag24h_price",
+      "shap_importance": 0.30613454769136633
+    },
+    {
+      "rank": 2,
+      "name": "fc_load_mw",
+      "shap_importance": 0.15995604291091955
+    },
+    {
+      "rank": 3,
+      "name": "lag168h_price",
+      "shap_importance": 0.12420903533221815
+    },
+    {
+      "rank": 4,
+      "name": "fc_hamburg_windspeed_100m",
+      "shap_importance": 0.06675626371217643
+    },
+    {
+      "rank": 5,
+      "name": "dayofweek",
+      "shap_importance": 0.059555817522806906
+    },
+    {
+      "rank": 6,
+      "name": "lag48h_price",
+      "shap_importance": 0.05195603076346561
+    },
+    {
+      "rank": 7,
+      "name": "agg_wind100m_mean",
+      "shap_importance": 0.051175521625282945
+    },
+    {
+      "rank": 8,
+      "name": "fc_dortmund_windspeed_100m",
+      "shap_importance": 0.04611026808176895
+    },
+    {
+      "rank": 9,
+      "name": "agg_solar_mean",
+      "shap_importance": 0.04361098509926441
+    },
+    {
+      "rank": 10,
+      "name": "lag48h_da_solar_mw",
+      "shap_importance": 0.03558975301863759
+    }
+  ],
+  "feature_types": {
+    "lag_features": 11,
+    "forecast_features": 63,
+    "time_features": 14,
+    "market_features": 2
+  }
+}

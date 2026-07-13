@@ -1,0 +1,15 @@
+[Unit]
+Description=EW1 Daily QRA Submission Timer (11:10 CET = 09:10 UTC, or 10:10 UTC in summer)
+Requires=ew1-submission.service
+
+[Timer]
+# 09:10 UTC = 11:10 CET (winter) / 11:10 CEST minus 1h offset
+# During CEST (summer, UTC+2): 11:10 local = 09:10 UTC  <- correct
+# During CET  (winter, UTC+1): 11:10 local = 10:10 UTC  <- needs adjustment in Nov
+# Simplest approach: use OnCalendar with Europe/Berlin timezone
+OnCalendar=*-*-* 11:10:00 Europe/Berlin
+RandomizedDelaySec=60
+Persistent=true
+
+[Install]
+WantedBy=timers.target

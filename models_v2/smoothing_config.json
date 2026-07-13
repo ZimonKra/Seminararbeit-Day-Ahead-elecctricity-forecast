@@ -1,0 +1,12 @@
+{
+  "night_hours": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "window": 3,
+  "narrow_pi": 0.7,
+  "wis_improvement_30d": -0.01377974691644468
+}

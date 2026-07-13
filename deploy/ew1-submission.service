@@ -1,0 +1,18 @@
+[Unit]
+Description=EW1 Daily QRA Submission to Energy Arena (Challenge 8 DE-LU)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Adjust User to whichever user owns the project on the VM
+User=ubuntu
+WorkingDirectory=/home/ubuntu/ew1-modular
+ExecStart=/home/ubuntu/ew1-modular/run_daily.sh
+StandardOutput=journal
+StandardError=journal
+# Load ARENA_API_KEY from the project .env file
+EnvironmentFile=/home/ubuntu/ew1-modular/.env
+
+[Install]
+WantedBy=multi-user.target

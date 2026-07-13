@@ -1,0 +1,13 @@
+======================================================= 
+EW1 Daily QRA Pipeline - 26.05.2026 11:39:58,12 
+======================================================= 
+ 
+[11:39:58,14] STEP 1: Fetching daily data (SMARD/ENTSO-E/Weather)... 
+Traceback (most recent call last):
+  File "c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\daily_pipeline.py", line 264, in <module>
+    from build_training_set import (
+  File "c:\Users\simon\Downloads\Neuer Ordner\EW1 Modular\src\build_training_set.py", line 32, in <module>
+    from sklearn.preprocessing import RobustScaler, StandardScaler
+ModuleNotFoundError: No module named 'sklearn'
+ 
+ERROR: Daily pipeline failed 

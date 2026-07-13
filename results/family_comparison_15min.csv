@@ -1,0 +1,5 @@
+,WIS,MAE,Cov95,Cov50,Bias
+LightGBM,12.5,19.205,78.311,29.755,-5.396
+Gradient Boosting (sklearn),12.8,20.087,84.911,40.571,-4.512
+Quantil-Random-Forest,12.58,20.235,93.492,52.418,-3.913
+Lineare Quantilregression (LEAR-nah),12.73,19.484,82.046,40.227,-5.177
